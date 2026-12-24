@@ -1,0 +1,1 @@
+# Colle sous cette ligne l'identifiant de l'application Microsoft (« ID d'application (client) »).
